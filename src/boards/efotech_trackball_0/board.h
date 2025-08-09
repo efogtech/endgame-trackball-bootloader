@@ -35,7 +35,10 @@
 #define LED_SECONDARY_PIN     _PINNUM(0, 24)
 #define LED_STATE_ON          1
 
-#define LED_NEOPIXEL          _PINNUM(0, 12)
+#ifdef LED_NEOPIXEL
+#undef LED_NEOPIXEL
+#endif
+
 #define NEOPIXELS_NUMBER      16
 #define BOARD_RGB_BRIGHTNESS  0x101010
 
