@@ -41,7 +41,7 @@
 
 #define LED_NEOPIXEL          _PINNUM(1, 9)
 #define NEOPIXELS_NUMBER      1
-#define BOARD_RGB_BRIGHTNESS  0xFFFFFF
+#define BOARD_RGB_BRIGHTNESS  0xFFFFFFF
 
 /*------------------------------------------------------------------*/
 /* BUTTON
